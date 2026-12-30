@@ -1,0 +1,4 @@
+pillow>=10.0.0
+# Optional (only if using tools/gen_firstframe_gemini.py without built-in image generation):
+# google-genai>=1.0.0
+# python-dotenv>=1.0.0
